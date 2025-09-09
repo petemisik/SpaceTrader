@@ -1,0 +1,14 @@
+/home/pete/Documents/dotnet/Trader/bin/Debug/net8.0/Trader
+/home/pete/Documents/dotnet/Trader/bin/Debug/net8.0/Trader.deps.json
+/home/pete/Documents/dotnet/Trader/bin/Debug/net8.0/Trader.runtimeconfig.json
+/home/pete/Documents/dotnet/Trader/bin/Debug/net8.0/Trader.dll
+/home/pete/Documents/dotnet/Trader/bin/Debug/net8.0/Trader.pdb
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.GeneratedMSBuildEditorConfig.editorconfig
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.AssemblyInfoInputs.cache
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.AssemblyInfo.cs
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.csproj.CoreCompileInputs.cache
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.dll
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/refint/Trader.dll
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.pdb
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/Trader.genruntimeconfig.cache
+/home/pete/Documents/dotnet/Trader/obj/Debug/net8.0/ref/Trader.dll
